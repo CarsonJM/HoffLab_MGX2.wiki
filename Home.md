@@ -36,7 +36,7 @@ After creating the environment, run:
 
 ## 6. Run the following command to deploy the HoffLab_MGX workflow in the specified directory
 
-`snakedeploy deploy-workflow https://github.com/CarsonJM/HoffLab_MGX.git . --tag v0.1-beta`
+`snakedeploy deploy-workflow https://github.com/CarsonJM/HoffLab_MGX.git . --tag v1.0-beta`
 
 *You should see 'config' and 'workflow' directories now*
 
