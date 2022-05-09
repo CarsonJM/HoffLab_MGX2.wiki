@@ -32,7 +32,7 @@ After creating the environment, run:
 
 `snakedeploy deploy-workflow https://github.com/CarsonJM/HoffLab_MGX.git . --branch master`
 
-`sed -i 's/master/"master"/g' workflow/Snakefile`
+`sed -i 's/branch=master/branch="master"/g' workflow/Snakefile`
 
 *You should see 'config' and 'workflow' directories now*
 
@@ -56,7 +56,6 @@ After creating the environment, run:
 *(If no assembly is required, simply put 1s into this column)*
 - the "R1" column should contain file paths to the forward read files
 - the "R2" column should contain file paths to the reverse read files
-- the "contig" column should contain file paths to the contig files (only if assembly was performed first)
 
 ## 8. Set up a cruncher profile to use the qsub system
 *(This step will only need to be performed once)*
