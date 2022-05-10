@@ -32,7 +32,7 @@ After creating the environment, run:
 
 `snakedeploy deploy-workflow https://github.com/CarsonJM/HoffLab_MGX.git . --branch master`
 
-`sed -i 's/branch=master/branch="master"/g' workflow/Snakefile`
+`sed -i 's/master/"master"/g' workflow/Snakefile`
 
 *You should see 'config' and 'workflow' directories now*
 
