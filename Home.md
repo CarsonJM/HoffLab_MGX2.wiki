@@ -30,9 +30,7 @@ After creating the environment, run:
 ## 5. Run the following command to deploy the HoffLab_MGX workflow in the specified directory
 *(A new snakemake directory should be deployed for each analysis)*
 
-`snakedeploy deploy-workflow https://github.com/CarsonJM/HoffLab_MGX.git . --branch master`
-
-`sed -i 's/master/"master"/g' workflow/Snakefile`
+`git clone https://github.com/CarsonJM/HoffLab_MGX.git`
 
 *You should see 'config' and 'workflow' directories now*
 
