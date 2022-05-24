@@ -31,6 +31,8 @@ After creating the environment, run:
 *(A new snakemake directory should be deployed for each analysis)*
 
 `git clone https://github.com/CarsonJM/HoffLab_MGX.git`
+mv HoffLab_MGX/workflow workflow
+mv HoffLab_MGX/config config
 
 *You should see 'config' and 'workflow' directories now*
 
