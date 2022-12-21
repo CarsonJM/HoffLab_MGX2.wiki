@@ -66,6 +66,10 @@ After creating the environment, run:
 
 `snakemake --profile config/simple/ -p`
 
+*This first run will use the checkpoint queue which has a maximum runtime of 4:00, which will not be long enough for certain jobs. These jobs will need to be re-submitted to the peds partition using the following command:
+
+`snakemake --profile config/simple/ -p --default-resources partition="compute-hugemem"`
+
 ## 11. Then run the following to generate a report from the workflow:
 
 `snakemake --profile config/simple/ --report <path to desired report location>`
