@@ -82,7 +82,7 @@ After creating the environment, run:
   
 ## 11. Then run the following command to run the workflow:
 
-`snakemake --profile cruncher`
+`snakemake --profile config/simple/ -p`
 
 ## 12. Then run the following to generate a report from the workflow:
 
