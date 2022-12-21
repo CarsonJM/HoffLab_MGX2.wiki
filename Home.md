@@ -9,6 +9,9 @@
 - to reattach to the screen use: `screen -r HoffLab_MGX`
 - to end the screen use when not on it: `screen -X -S HoffLab_MGX kill`
 
+## 2. Request compute node
+`salloc -A pedslabs -p compute-hugemem -N 1 -c 1 --mem=10GB --time=48:00:00`
+
 ## 2. Make a snakemake conda environment using following command:
 *(This step only needs to be performed once)*
 
